@@ -1,0 +1,36 @@
+.preloader-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg-dark);
+  z-index: 9999999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.preloader-text-wrapper {
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.preloader-text {
+  font-family: 'Syncopate', sans-serif;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: 0.1em;
+}
+
+.preloader-progress {
+  position: absolute;
+  bottom: 50px;
+  width: 200px;
+  height: 2px;
+  background-color: var(--text-main);
+  transform-origin: left;
+}

@@ -1,0 +1,165 @@
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 150px;
+  position: relative;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  position: relative;
+  z-index: 10;
+}
+
+.huge-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid var(--border-light);
+  padding-top: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.role-tag {
+  font-family: 'Syncopate', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+}
+
+.bio-brutalist {
+  font-size: 1.1rem;
+  color: var(--text-main);
+  max-width: 400px;
+  text-align: center;
+}
+
+.hero-socials {
+  display: flex;
+  gap: 20px;
+  font-family: 'Syncopate', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+}
+
+.hero-socials a {
+  transition: opacity 0.3s;
+}
+
+.hero-socials a:hover {
+  opacity: 0.5;
+}
+
+.mobile-only-card {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 120px;
+    justify-content: flex-start;
+  }
+  .hero-content {
+    gap: 40px;
+    align-items: center;
+  }
+  .huge-title {
+    align-items: center;
+    text-align: center;
+  }
+  .hero-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .role-tag, .bio-brutalist {
+    text-align: center;
+  }
+  .hero-socials {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .desktop-only-card {
+    display: none !important;
+  }
+  
+  .mobile-only-card {
+    display: block;
+    position: relative;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 280px;
+    opacity: 0.9;
+  }
+  
+  .mobile-only-card .id-card-glass {
+    width: 100%;
+  }
+}
+
+/* Background ID Card */
+.id-card-bg {
+  position: absolute;
+  top: -50px;
+  right: 10%;
+  z-index: 0;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.id-card-lanyard {
+  width: 4px;
+  height: 250px;
+  background: var(--border-light);
+  margin: 0 auto;
+}
+
+.id-card-glass {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-light);
+  padding: 15px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 4px; /* brutalist slight round */
+}
+
+.id-card-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-bottom: 15px;
+  filter: grayscale(100%) contrast(120%);
+}
+
+.id-card-details {
+  text-align: center;
+}
+
+.id-card-name {
+  font-family: 'Syncopate', sans-serif;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: var(--text-main);
+}
+
+.id-card-title {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
